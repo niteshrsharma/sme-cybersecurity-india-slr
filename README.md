@@ -2,7 +2,7 @@
 
 This repository holds the supplementary data for the paper:
 
-> N. Sharma, "Cybersecurity Practices and Adoption Barriers in Indian Small and Medium Enterprises: A Systematic Literature Review with Comparative Evidence from Emerging Economies (2020–2026)," manuscript, 2026.
+> N. R. Sharma, "Cybersecurity Practices and Adoption Barriers in Indian Small and Medium Enterprises: A Systematic Literature Review with Comparative Evidence from Emerging Economies (2020–2026)," manuscript, 2026.
 
 The review followed PRISMA 2020 and the Kitchenham and Charters guidelines for systematic reviews. It included 53 studies: 7 on India and 46 from other emerging and developing economies, reported as a separate comparative set.
 
